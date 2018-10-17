@@ -1,5 +1,3 @@
-# FTCoreUtility
-
 FTCoreUtility is a shared component used accross MobileCore. This contains most frequently used extension utilities.
 
 * Application Theming
