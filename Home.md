@@ -15,17 +15,24 @@ MobileCore takes care of all these hassles for you. Its a Swift library consisti
 - [x] Secure storage with Keychain.
 
 
-### What's included
+## Get Started
 
-MobileCore contains the following projects, an integrated sample workspace `FTMobileCoreSampleWorkspace` featuring the usecase on how these framework works together.
+MobileCore contains the following projects, an integrated sample workspace `FTMobileCoreSampleWorkspace` featuring the use-case on how these framework works together.
 
+- Download the source ['MobileCore'](https://github.com/ppraveentr/MobileCore.git) to your subdirectory.
+- Add below Projects to yours workspace.
 ```
 MobileCore/
 ├── FTCoreUtility
 ├── FTMobileCore
-├── FTMobileCoreUI
-└── FTMobileCoreSampleWorkspace
+└── FTMobileCoreUI
 ```
+- Folow the steps provided in ['Embedding Frameworks In An App'](https://developer.apple.com/library/content/technotes/tn2435/_index.html) to link the 'MobileCore' frameworks to your Xcode project.
+- Add the following imports to your bridging header.
+	- #import <FTMobileCore/FTMobileCore.h>
+	- #import <FTMobileCoreUI/FTMobileCoreUI.h>
+
+That's it - now your are good to go and start writing beautiful applicaiton! Let the MobileCode most of the heavy lifting for you.
 
 ## TODO List
 
