@@ -58,7 +58,6 @@ Below are the list of things I’m in plan adding into Mobile Core.
 - Content Management for multi-language support using Core-data.
 - Inbuild Crash reporter.
 - Customizing Push notification.
-- Simplyfing FTCoreUtility’s FTUI<elements> to swift extension.
 - and more!!! as I think through 🤔
 
 ## Credits
