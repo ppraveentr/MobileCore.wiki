@@ -4,11 +4,10 @@ All you need to do is load the `Themes.json` in AppleDelegate file and you are s
 
 ### Theme loading
 ```swift
- if
-    let theme = Bundle.main.path(forResource: "Themes", ofType: "json"),
-    let themeContent: FTThemeDic = try! theme.jsonContentAtPath() {
-        FTThemesManager.setupThemes(themes: themeContent, imageSourceBundle: [Bundle(for: AppDelegate.self)])
-	}
+    if let theme = kMobileCoreBundle?.path(forResource: "Themes", ofType: "json"),
+       let themeContent: ThemeModel = try? theme.jsonContentAtPath() {
+          ThemesManager.setupThemes(themes: themeContent)
+    }
 ```
 The appearance of each unique property can be added as entity in `Themes.json` and set the respective property name for UIElements. 
 
@@ -16,12 +15,12 @@ The appearance of each unique property can be added as entity in `Themes.json` a
 ![Button theme](https://github.com/ppraveentr/Gif-images/blob/master/MobileCore-Button-Tap.gif)
 ```swift
 
- let button = FTButton()
+ let button = UIButton()
  button.theme = "button14R"
  button.setTitle("Tap me", for: .normal)
         
         
- let buttonDisabled = FTButton()
+ let buttonDisabled = UIButton()
  buttonDisabled.theme = "button14R"
  buttonDisabled.setTitle("Disabled", for: .normal)
  buttonDisabled.isEnabled = false
@@ -76,7 +75,7 @@ The appearance of each unique property can be added as entity in `Themes.json` a
                 "backgroundColor": "white"
             }
         },
-        "FTButton": {
+        "UIButton": {
             "default": {
                 "textfont": "system14",
                 "textcolor": "black",
@@ -100,7 +99,7 @@ The appearance of each unique property can be added as entity in `Themes.json` a
                 "textcolor": "yellow"
             }
         },
-        "FTLabel": {
+        "UILabel": {
             "default": {
                 "textfont": "system14",
                 "textcolor": "black",
