@@ -14,25 +14,41 @@ MobileCore takes care of all these hassles for you. Its a Swift library consisti
 - [x] Customised UIKit elements.
 - [x] Secure storage with Keychain.
 
+MobileCore contains an integrated sample workspace `MobileCoreExample` featuring the use-case on how this framework works.
 
-## Get Started
+## Get Started 
 
-MobileCore contains the following projects, an integrated sample workspace `FTMobileCoreSampleWorkspace` featuring the use-case on how these framework works together.
+Before we create our new iOS project, let's discuss the libraries and resources we will use.
 
-- Download the source ['MobileCore'](https://github.com/ppraveentr/MobileCore.git) to your subdirectory.
-- Add below Projects to yours workspace.
 ```
 MobileCore/
-├── FTCoreUtility
-├── FTMobileCore
-└── FTMobileCoreUI
+├── AppTheming
+├── CoreUtility (Frequently used utility by extension)
+├── CoreUI
+└── NetworkLayer
 ```
-- Folow the steps provided in ['Embedding Frameworks In An App'](https://developer.apple.com/library/content/technotes/tn2435/_index.html) to link the 'MobileCore' frameworks to your Xcode project.
-- Add the following imports to your bridging header.
-	- #import <FTMobileCore/FTMobileCore.h>
-	- #import <FTMobileCoreUI/FTMobileCoreUI.h>
 
-That's it - now your are good to go and start writing beautiful applicaiton! Let the MobileCode most of the heavy lifting for you.
+### Using CococaPods
+
+We'll be using CocoaPods to manage our dependencies. 
+CocoaPods is a Ruby gem and command line tool  that makes it easy to add dependencies to your project. 
+We prefer CocoaPods over Git submodules  due to its ease of implementation  and the wide variety of third-party libraries available as pods. 
+CocoaPods will not only download the libraries we need and link them to our project in Xcode, it will also allow us to easily manage  and update which version of each library we want to use. Installing gem and creating a podfile is covered in more detail on their [CocoaPods](http://guides.cocoapods.org/using/getting-started.html) website. 
+
+Below is the podfile we're going to use for this project.
+
+	platform :ios, '9.0'
+
+	target 'YourMobileApp' do
+	   pod 'MobileCore', '~> 0.1.0'
+	end
+
+Once you've updated your podfile, go ahead and run `$ pod install`.
+
+#### Tips:
+Add `@import MobileCore;` to your bridging header, to use it across the application.
+
+That's it - now your are good to go and start writing beautiful application and let the MobileCore do the heavy lifting for you.
 
 ## TODO List
 
