@@ -1,5 +1,3 @@
-## AppTheming
-
 * `@IBInspectable public var theme: String?` — inspectable property to set appearance style from Interface Builder for all UIView elements
 
 All you need to do is load the `Themes.json` in AppleDelegate file and you are set for start developing the application. also pass on `Bundle` for the images used.
