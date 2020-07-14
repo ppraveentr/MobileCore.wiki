@@ -1,6 +1,8 @@
 **Basics**
 - [Home](https://github.com/ppraveentr/MobileCore/wiki)
 - [Get Started](https://github.com/ppraveentr/MobileCore/wiki/Get-Started)
-- [Core-Utility](https://github.com/ppraveentr/MobileCore/wiki/FTCoreUtility)
-- [Mobile-Core](https://github.com/ppraveentr/MobileCore/wiki/FTMobileCore)
+- [Application Theming](https://github.com/ppraveentr/MobileCore/wiki/AppTheming)
+- [Core-Utility](https://github.com/ppraveentr/MobileCore/wiki/CoreUtility)
+- [Core-UI-Extensions](https://github.com/ppraveentr/MobileCore/wiki/CoreUI)
+- [NetworkLayer](https://github.com/ppraveentr/MobileCore/wiki/NetworkLayer)
 - [Prototype](https://github.com/ppraveentr/MobileCore/wiki/Prototype)
