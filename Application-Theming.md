@@ -1,4 +1,4 @@
-## Application Theming
+## AppTheming
 
 * `@IBInspectable public var theme: String?` — inspectable property to set appearance style from Interface Builder for all UIView elements
 
